@@ -1,6 +1,6 @@
 # QueryFlow – Hybrid RAG Assistant
 
-**A voice-enabled Retrieval-Augmented Generation (RAG) system combining Gemini API, Hugging Face, Faiss, and ElevenLabs to deliver accurate, responsive, and human-like query answering via an elegant Streamlit interface.**
+**A voice-enabled Retrieval-Augmented Generation (RAG) system combining OpenRouter API, Hugging Face, Faiss, and ElevenLabs to deliver accurate, responsive, and human-like query answering via an elegant Streamlit interface.**
 
 ## Screenshots
 
